@@ -9,6 +9,7 @@ npm run build
 ```
 
 - **Links & contact** (App Store / Play URLs, email): `src/lib/site.ts`
+- **Analytics**: Google Tag Manager (`GTM-N6TK74X8`) loads on every page. Store button clicks push a `store_click` event with `store` set to `app_store` or `google_play`. Add the GA4 tag inside the GTM container.
 - **Brand tokens** (colours, fonts): `src/app/globals.css` — mirrored from the app's theme
 - **Sections**: `src/components/*` composed in `src/app/page.tsx`
 - **Legal**: `/privacy` and `/terms` — text mirrors the in-app copy in the app repo's `SettingsPage.tsx`; keep them in sync

@@ -16,6 +16,7 @@ const sections: LegalSection[] = [
       "Habit Data: Daily check-ins and habit completion records.",
       "Device Data: Device type, operating system, and app version for troubleshooting.",
       "Usage Data: App interaction patterns to improve user experience.",
+      "Website Data: Pages visited, device type, approximate location, and App Store or Google Play button clicks on joinindigo.app.",
     ],
   },
   {
@@ -36,6 +37,12 @@ const sections: LegalSection[] = [
     heading: "Data Sharing",
     body: [
       "We do not sell, rent, or share your personal data with third parties for marketing purposes. We may share anonymized, aggregated data for research purposes.",
+    ],
+  },
+  {
+    heading: "This Website",
+    body: [
+      "joinindigo.app uses Google Tag Manager to load analytics tags, including Google Analytics. These tools help us understand how people find and use the website. Google processes this data according to its own privacy policy. You can control cookies through your browser settings.",
     ],
   },
   {
@@ -78,7 +85,7 @@ export default function PrivacyPage() {
   return (
     <LegalPage
       title="Privacy Policy"
-      updated="March 4, 2026"
+      updated="December 21, 2026"
       intro="Your privacy is important to us. This Privacy Policy explains how Indigo collects, uses, and protects your information."
       sections={sections}
     />
