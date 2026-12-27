@@ -16,7 +16,7 @@ export function Hero() {
           {/* Copy */}
           <div className="relative z-10 pb-4 text-center lg:pb-28 lg:text-left">
             <p className="hidden items-center sm:inline-flex gap-2 rounded-full border border-white/15 bg-white/10 py-1.5 pl-1.5 pr-4 text-sm font-semibold text-white/90 backdrop-blur">
-              <Image src="/mascot/indigo.webp" alt="" width={24} height={24} className="h-6 w-6" />
+              <Image src="/mascot/indigo-dark.webp" alt="" width={24} height={24} className="h-6 w-6" />
               Your AI longevity friend
             </p>
 
@@ -51,7 +51,7 @@ export function Hero() {
             </svg>
 
             <Image
-              src="/mascot/indigo.webp"
+              src="/mascot/indigo-dark.webp"
               alt=""
               width={160}
               height={160}

@@ -8,7 +8,7 @@ export function Footer() {
       <div className="mx-auto flex max-w-6xl flex-col gap-8 sm:flex-row sm:items-start sm:justify-between">
         <div className="max-w-sm">
           <Link href="/" aria-label="Indigo home">
-            <Logo />
+            <Logo mascot="light" />
           </Link>
           <p className="mt-4 text-sm leading-relaxed text-muted">
             {site.tagline} Indigo is a wellness app, not a medical device, and doesn&rsquo;t provide medical advice.

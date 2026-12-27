@@ -57,7 +57,7 @@ export function Features() {
                 <p className="mt-3 max-w-md text-[15px] leading-relaxed text-white/80">
                   Join a 30-day challenge, climb the ranks and watch your progress grid fill up. A little friendly competition goes a long way.
                 </p>
-                <Image src="/mascot/indigo-challenge.webp" alt="" width={140} height={140} className="mt-6 h-28 w-28 animate-float" />
+                <Image src="/mascot/indigo-happy-dark.webp" alt="" width={140} height={140} className="mt-6 h-28 w-28 animate-float" />
               </div>
               <ScreenCrop src="/screens/challenge.webp" alt="The 30-Day Cardio Burn challenge with your rank and progress" height="h-80" dark />
             </div>
