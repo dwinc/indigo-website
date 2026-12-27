@@ -19,10 +19,10 @@ export function FinalCta() {
           <p className="mt-4 text-sm font-medium text-white/60">Free to download</p>
           <Image
             src="/mascot/indigo-friends.webp"
-            alt="Two Indigo characters waving"
-            width={420}
-            height={280}
-            className="mx-auto mt-10 h-auto w-64 translate-y-3 sm:w-80"
+            alt="Indigo hugging two smaller friends"
+            width={400}
+            height={400}
+            className="mx-auto mt-10 h-auto w-56 translate-y-1 sm:w-72"
           />
         </div>
       </Reveal>

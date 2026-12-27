@@ -143,7 +143,7 @@ function Leaderboard() {
           <span className="block font-display font-bold">Weekend Warriors</span>
           <span className="text-xs font-medium text-muted">3 members · resets Sunday</span>
         </span>
-        <Image src="/mascot/indigo-friends.webp" alt="" width={64} height={43} className="ml-auto h-9 w-auto" />
+        <Image src="/mascot/indigo-friends.webp" alt="" width={44} height={44} className="ml-auto h-11 w-11" />
       </div>
       <ol className="mt-4 space-y-1.5">
         {squad.map((m, i) => (

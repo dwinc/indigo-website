@@ -17,7 +17,7 @@ const label = "text-[9px] font-bold uppercase tracking-[0.14em] text-white/45";
 
 /**
  * Store-screenshot "no homework" frame, as a before/after section.
- * Top: generic tech-heavy health-app clutter around a dizzy Indigo.
+ * Top: generic tech-heavy health-app clutter around an overwhelmed Indigo.
  * Bottom: a light sheet with the habit checklist. The clutter is deliberately
  * generic so it reads as "other apps" without copying any one of them.
  */
@@ -124,8 +124,8 @@ function ClutterVisual() {
       <Image
         src="/mascot/indigo-dizzy.webp"
         alt=""
-        width={640}
-        height={631}
+        width={560}
+        height={560}
         className="absolute left-1/2 top-[46%] z-10 h-auto w-[9.5rem] -translate-x-1/2 -translate-y-1/2 animate-float drop-shadow-[0_20px_30px_rgba(0,0,0,0.55)] sm:w-[12rem]"
       />
     </div>
@@ -138,8 +138,8 @@ function HabitChecklist() {
       <Image
         src="/mascot/indigo-talking.webp"
         alt=""
-        width={640}
-        height={707}
+        width={560}
+        height={560}
         className="absolute -right-2 -top-10 h-auto w-[4.75rem] drop-shadow-[0_16px_24px_rgba(99,102,241,0.4)] sm:-right-3 sm:-top-12 sm:w-[5.75rem]"
       />
       <div className="flex items-baseline gap-2 px-1">
